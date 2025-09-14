@@ -6,7 +6,7 @@ import Image from "next/image";
 import { useState, useRef, useEffect, useCallback } from "react";
 import { FaChevronLeft, FaChevronRight } from "react-icons/fa";
 
-const images = ["hero.png", "hero2.png", "hero2.png", "hero2.png"];
+const images = ["hero.png", "hero2.png", "hero3.png", "hero4.png"];
 
 const Hero = () => {
   const [angle, setAngle] = useState(0);
@@ -130,7 +130,7 @@ const Hero = () => {
   }, [isAnimating, rotatePlates]);
 
   return (
-    <section className="min-h-screen flex flex-col md:flex-row items-center justify-between overflow-hidden">
+    <section className="min-h-screen flex flex-col md:flex-row items-center justify-between ">
       {/* Text Content */}
       <div className="md:w-1/2 space-y-6 text-center md:text-left px-4 md:px-8 lg:px-16 py-12">
         <motion.h1
@@ -164,51 +164,11 @@ const Hero = () => {
       {/* Circular Spinner with 4 Plates */}
       <div className="md:w-1/2 relative h-96 md:h-[600px] flex items-center justify-center mt-10 md:mt-0 overflow-visible translate-x-[50%]">
         {/* Animated Gradient Background */}
-        <motion.div
-          className="absolute w-full h-full top-0 left-0 scale-[1.5] rounded-full"
-          animate={{
-            background: [
-              "radial-gradient(circle, var(--primary) 0%, var(--secondary) 50%, transparent 70%)",
-            ],
-            rotate: [0, 180, 360],
-            scale: [1, 1.1, 1],
-          }}
-          transition={{
-            duration: 8,
-            repeat: Infinity,
-            ease: "linear",
-          }}
-          style={{
-            opacity: 0.3,
-            filter: "blur(20px)",
-          }}
-        />
-
-        {/* Additional pulsing layer */}
-        <motion.div
-          className="absolute w-full h-full top-0 left-0 scale-[1.8] rounded-full"
-          animate={{
-            opacity: [0.1, 0.2, 0.1],
-            scale: [1.8, 2, 1.8],
-          }}
-          transition={{
-            duration: 4,
-            repeat: Infinity,
-            ease: "easeInOut",
-          }}
-          style={{
-            background:
-              "radial-gradient(circle, var(--highlights) 0%, transparent 70%)",
-          }}
-        />
 
         <div className="relative w-96 h-96 md:w-[500px] md:h-[500px]">
           {/* Circle path (visual guide) - Only show the right half */}
-          <div className="absolute inset-0 flex items-center justify-center -z-10 overflow-hidden">
-            <div
-              className="w-80 h-80 md:w-96 md:h-96 rounded-full border-2 border-dashed border-highlights opacity-30 
-              translate-x-1/2"
-            ></div>
+          <div className="absolute inset-0 flex items-center justify-center -z-10 ">
+            <div className="w-80 h-80 md:w-96 md:h-96 scale-[1.5] rounded-full bg-primary"></div>
           </div>
 
           {/* Four Plates with equal spacing */}
@@ -218,7 +178,7 @@ const Hero = () => {
             return (
               <motion.div
                 key={plateIndex}
-                className="absolute w-64 h-64  md:w-64 md:h-64 lg:w-96 lg:h-96"
+                className="absolute w-64 h-64  md:w-64 md:h-64 lg:w-80 lg:h-80"
                 animate={{
                   x: position.x,
                   y: position.y,
@@ -241,7 +201,7 @@ const Hero = () => {
                   src={`/images/${images[plateIndex]}`}
                   alt="Chinese cuisine"
                   fill
-                  className="object-contain drop-shadow-lg hover:scale-[1.1] origin-center duration-200"
+                  className=" absolute object-cover drop-shadow-lg hover:scale-[1.1] origin-center duration-200"
                 />
               </motion.div>
             );
