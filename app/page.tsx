@@ -6,10 +6,10 @@ import MovingDish from "@/components/sections/MovingDish";
 
 export default function Home() {
   return (
-    <main className="max-w-screen overflow-x-hidden">
+    <main className="max-w-screen overflow-x-hidden relative">
       <Hero />
       <FeaturedDishes />
-      <section className="py-16 px-4 md:px-8 lg:px-16 bg-background">
+      <section className="py-16 px-4 md:px-8 lg:px-16 ">
         <div className="max-w-6xl mx-auto">
           <div className="text-center mb-12">
             <h2 className="text-4xl md:text-5xl font-bold text-primary mb-4">

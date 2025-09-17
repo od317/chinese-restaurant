@@ -108,7 +108,7 @@ const MovingDish = () => {
   };
 
   return (
-    <section className="relative py-20 px-4 md:px-8 lg:px-16 bg-gradient-to-br from-highlights/20 to-primary/10 overflow-hidden">
+    <section className="relative py-20 px-4 md:px-8 lg:px-16  from-highlights/20 to-primary/10 overflow-hidden">
       {/* Background decorative elements */}
       <div className="absolute inset-0 overflow-hidden">
         <div className="absolute top-10 left-10 w-72 h-72 bg-primary/5 rounded-full blur-3xl"></div>

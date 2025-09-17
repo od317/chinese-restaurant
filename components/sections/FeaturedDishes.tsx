@@ -109,7 +109,7 @@ const FeaturedDishes = () => {
   return (
     <section
       id="featured-dishes"
-      className="py-20 px-4 md:px-8 lg:px-16 bg-background overflow-hidden"
+      className="py-20 px-4 md:px-8 lg:px-16  overflow-hidden"
     >
       <div className="max-w-7xl mx-auto">
         {/* Section Header */}

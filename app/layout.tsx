@@ -3,6 +3,8 @@ import type { Metadata } from "next";
 import { Geist, Geist_Mono } from "next/font/google";
 import "./globals.css";
 import Header from "@/components/layout/Header";
+import GrowingScrollLine from "@/components/animations/ScrollGrowthLine";
+import Footer from "@/components/layout/Footer";
 
 const geistSans = Geist({
   variable: "--font-geist-sans",
@@ -16,7 +18,8 @@ const geistMono = Geist_Mono({
 
 export const metadata: Metadata = {
   title: "Authentic Chinese Restaurant",
-  description: "Experience the rich flavors and traditions of China with our carefully crafted dishes",
+  description:
+    "Experience the rich flavors and traditions of China with our carefully crafted dishes",
 };
 
 export default function RootLayout({
@@ -29,8 +32,11 @@ export default function RootLayout({
       <body
         className={`${geistSans.variable} ${geistMono.variable} antialiased`}
       >
+        <GrowingScrollLine />
+
         <Header />
         {children}
+        <Footer />
       </body>
     </html>
   );

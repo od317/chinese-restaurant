@@ -52,7 +52,7 @@ export default function LazyRamenScene() {
         <div className="w-full h-full bg-gray-100 animate-pulse rounded-lg"></div>
       ) : (
         // Loading placeholder
-        <div className="w-full h-full bg-gradient-to-br from-highlights/20 to-primary/10 flex items-center justify-center rounded-lg">
+        <div className="w-full h-full from-highlights/20 to-primary/10 flex items-center justify-center rounded-lg">
           <div className="text-center">
             <div className="animate-spin rounded-full h-12 w-12 border-b-2 border-primary mx-auto mb-4"></div>
             <p className="text-primary font-medium">
